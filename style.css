@@ -1,0 +1,68 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    margin: 0;
+}
+
+header {
+    background: #004aad;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.district-list {
+    padding: 20px;
+}
+
+.district-list ul {
+    list-style: none;
+    padding: 0;
+}
+
+.district-list li {
+    background: white;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 8px;
+    cursor: pointer;
+    border: 1px solid #ccc;
+}
+
+.district-list li:hover {
+    background: #dceaff;
+}
+
+.hidden {
+    display: none;
+}
+
+#details {
+    padding: 20px;
+}
+
+table {
+    width: 100%;
+    background: white;
+    border-collapse: collapse;
+}
+
+table th,
+table td {
+    border: 1px solid #aaa;
+    padding: 10px;
+    text-align: center;
+}
+
+.back-btn {
+    background: #004aad;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.back-btn:hover {
+    background: #00367a;
+}

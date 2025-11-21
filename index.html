@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karnataka District Clone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Karnataka District Information</h1>
+        <p>Select any district to view officer details (2020–2025)</p>
+    </header>
+
+    <section class="district-list">
+        <h2>Districts</h2>
+
+        <ul>
+            <li onclick="showDistrict('Bengaluru Urban')">Bengaluru Urban</li>
+            <li onclick="showDistrict('Chitradurga')">Chitradurga</li>
+            <li onclick="showDistrict('Davanagere')">Davanagere</li>
+        </ul>
+    </section>
+
+    <section id="details" class="hidden">
+        <button class="back-btn" onclick="goBack()">⬅ Back</button>
+        <h2 id="district-title"></h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Year</th>
+                    <th>DC (Deputy Commissioner)</th>
+                    <th>Police Commissioner / SP</th>
+                    <th>Higher Officer</th>
+                </tr>
+            </thead>
+
+            <tbody id="details-body"></tbody>
+        </table>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
